@@ -21,43 +21,16 @@ header-includes:
 ---
 
 <style>
-.profile-container {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 40px;
-  margin-top: 30px;
+/* Base: one text size, comfortable line height */
+body {
+  font-size: 17px;
+  line-height: 1.6;
 }
-.profile-text {
-  flex: 1;
+.main-container {
+  max-width: 900px;
 }
-.profile-image {
-  flex: 0 0 230px;
-}
-@media (max-width: 768px) {
-  .profile-container {
-    flex-direction: column;
-  }
-  .profile-text {
-    order: 1;
-  }
-  .profile-image {
-    order: 2;
-    margin-top: 20px;
-    align-self: flex-start;
-  }
-  .profile-image img {
-    width: 160px;
-  }
-}
-ul li {
-  margin-bottom: 0.8em;
-}
-.note {
-  display: block;
-  margin-top: 4px;
-  font-size: 0.85em;
-  color: #6c757d;
+p {
+  margin-bottom: 14px;
 }
 a {
   color: #1b6b47;
@@ -65,6 +38,12 @@ a {
 a:hover, a:focus {
   color: #124a31;
 }
+hr {
+  margin: 40px 0 0 0;
+  border-top: 1px solid #e3e6e8;
+}
+
+/* Header: name, role line, links */
 #header {
   display: none;
 }
@@ -74,19 +53,25 @@ a:hover, a:focus {
   align-items: baseline;
   flex-wrap: wrap;
   gap: 8px 28px;
-  margin-top: 30px;
-  padding-bottom: 14px;
+  margin-top: 36px;
+  padding-bottom: 18px;
   border-bottom: 1px solid #e3e6e8;
 }
 .site-header p {
   margin: 0;
 }
 .site-header .site-name {
-  font-size: 2em;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
   margin: 0 0 4px 0;
 }
 .site-header .site-role {
-  color: #6c757d;
+  font-size: 16px;
+  color: #5f6b76;
+}
+.site-nav {
+  font-size: 16px;
 }
 .site-nav a {
   margin-left: 24px;
@@ -94,6 +79,77 @@ a:hover, a:focus {
 }
 .site-nav a:first-child {
   margin-left: 0;
+}
+
+/* Section headings: all the same size */
+h2 {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 36px 0 14px 0;
+}
+
+/* Profile: text left, portrait right */
+.profile-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 48px;
+}
+.profile-text {
+  flex: 1;
+}
+.profile-text ul {
+  padding-left: 22px;
+}
+.profile-text li {
+  margin-bottom: 8px;
+}
+.profile-image {
+  flex: 0 0 220px;
+  margin-top: 42px;
+}
+.profile-image img {
+  display: block;
+  width: 100%;
+}
+
+/* Papers: bold title, grey description underneath */
+#work-in-progress ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+#work-in-progress li {
+  margin-bottom: 20px;
+}
+#work-in-progress li > em {
+  font-style: normal;
+  font-weight: 700;
+}
+.note {
+  display: block;
+  margin-top: 3px;
+  font-size: 15px;
+  line-height: 1.55;
+  color: #5f6b76;
+}
+
+/* Small screens: portrait under the text */
+@media (max-width: 768px) {
+  .profile-container {
+    flex-direction: column;
+    gap: 0;
+  }
+  .profile-text {
+    order: 1;
+  }
+  .profile-image {
+    order: 2;
+    flex: none;
+    width: 160px;
+    margin-top: 8px;
+  }
 }
 </style>
 
@@ -110,7 +166,7 @@ a:hover, a:focus {
 <div class="profile-container">
 <div class="profile-text">
 
-### Background
+## Background
 
 I am a **PhD candidate in political science** (University of Bern) with an **MA in Economics** (University of Zurich), studying community-based governance. I work at the [Institute of Political Science](https://www.ipw.unibe.ch/) and the [Wyss Academy for Nature](https://www.wyssacademy.org/en).
 
