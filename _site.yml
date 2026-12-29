@@ -1,7 +1,12 @@
 name: "remo-agovic-site"
 output_dir: "docs"
+exclude: ["cv"]
+include: [".nojekyll"]
 
 output:
   html_document:
-    theme: flatly
-
+    theme: null
+    highlight: null
+    mathjax: null
+    includes:
+      in_header: _head.html

@@ -1,211 +1,110 @@
 ---
-title: "Remo Agovic"
 pagetitle: "Remo Agovic – PhD Candidate in Political Science, University of Bern"
+lang: en
 output: html_document
-header-includes:
-  - <meta name="description" content="PhD candidate in political science (University of Bern) with an MA in Economics (University of Zurich), studying community-based governance.">
-  - <meta name="author" content="Remo Agovic">
-  - <meta name="keywords" content="Remo Agovic, political science, PhD candidate, University of Bern, Wyss Academy for Nature, community-based governance, community-based conservation, collective land rights, political economy">
-  - <link rel="canonical" href="https://remoagovic.github.io/">
-  - <meta property="og:type" content="profile">
-  - <meta property="og:site_name" content="Remo Agovic">
-  - <meta property="og:title" content="Remo Agovic">
-  - <meta property="og:description" content="PhD candidate in political science (University of Bern) with an MA in Economics (University of Zurich), studying community-based governance.">
-  - <meta property="og:url" content="https://remoagovic.github.io/">
-  - <meta property="og:image" content="https://remoagovic.github.io/portrait.jpg">
-  - <meta name="twitter:card" content="summary">
-  - <meta name="twitter:title" content="Remo Agovic">
-  - <meta name="twitter:description" content="PhD candidate in political science (University of Bern) with an MA in Economics (University of Zurich), studying community-based governance.">
-  - <meta name="twitter:image" content="https://remoagovic.github.io/portrait.jpg">
-  - '<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Remo Agovic","url":"https://remoagovic.github.io/"},{"@type":"Person","name":"Remo Agovic","url":"https://remoagovic.github.io/","image":"https://remoagovic.github.io/portrait.jpg","jobTitle":"PhD candidate in political science","affiliation":[{"@type":"CollegeOrUniversity","name":"University of Bern"},{"@type":"Organization","name":"Wyss Academy for Nature"}],"alumniOf":[{"@type":"CollegeOrUniversity","name":"University of Zurich"},{"@type":"CollegeOrUniversity","name":"University of Bern"}],"knowsAbout":["community-based governance","political economy","community-based conservation","collective land rights"],"sameAs":["https://www.wyssacademy.org/en/about-us/team/remo-agovic","https://www.linkedin.com/in/remo-agovic-34487b167/","https://github.com/RemoAgovic"]}]}</script>'
 ---
 
-<style>
-/* Base: one text size, comfortable line height */
-body {
-  font-size: 17px;
-  line-height: 1.6;
-}
-.main-container {
-  max-width: 900px;
-}
-p {
-  margin-bottom: 14px;
-}
-a {
-  color: #1b6b47;
-}
-a:hover, a:focus {
-  color: #124a31;
-}
-hr {
-  margin: 40px 0 0 0;
-  border-top: 1px solid #e3e6e8;
-}
+<!--
+  The page is written as plain HTML so the layout stays exact.
+  To change text, edit it between the tags below and knit.
+  Styles and search-engine tags live in _head.html.
+-->
 
-/* Header: name, role line, links */
-#header {
-  display: none;
-}
-.site-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: 8px 28px;
-  margin-top: 36px;
-  padding-bottom: 18px;
-  border-bottom: 1px solid #e3e6e8;
-}
-.site-header p {
-  margin: 0;
-}
-.site-header .site-name {
-  font-size: 30px;
-  font-weight: 700;
-  line-height: 1.2;
-  margin: 0 0 4px 0;
-}
-.site-header .site-role {
-  font-size: 16px;
-  color: #5f6b76;
-}
-.site-nav {
-  font-size: 16px;
-}
-.site-nav a {
-  margin-left: 24px;
-  font-weight: 700;
-}
-.site-nav a:first-child {
-  margin-left: 0;
-}
+```{=html}
+<div class="page">
 
-/* Section headings: all the same size */
-h2 {
-  font-size: 22px;
-  font-weight: 700;
-  line-height: 1.3;
-  margin: 36px 0 14px 0;
-}
+  <header class="masthead grid">
+    <div class="name">
+      <h1>Remo Agovic</h1>
+      <p class="role">PhD candidate in political science<br>University of Bern and Wyss Academy for Nature</p>
+    </div>
+    <nav>
+      <a href="RemoAgovic_CV.pdf">CV</a>
+      <a href="mailto:remo.agovic@wyssacademy.org">Email</a>
+      <a href="https://www.linkedin.com/in/remo-agovic-34487b167/">LinkedIn</a>
+      <a href="https://github.com/RemoAgovic">GitHub</a>
+    </nav>
+  </header>
 
-/* Profile: text left, portrait right */
-.profile-container {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 48px;
-}
-.profile-text {
-  flex: 1;
-}
-.profile-text ul {
-  padding-left: 22px;
-}
-.profile-text li {
-  margin-bottom: 8px;
-}
-.profile-image {
-  flex: 0 0 220px;
-  margin-top: 42px;
-}
-.profile-image img {
-  display: block;
-  width: 100%;
-}
+  <section class="row grid">
+    <h2>Background</h2>
+    <div class="main">
+      <p class="lead">I study community-based governance: what happens when governments hand authority over land and natural resources to local communities.</p>
+      <p class="asks">My dissertation (currently) asks:</p>
+      <ul class="lines questions">
+        <li>When does it bring the state closer to people?</li>
+        <li>How do residents want to share authority with the government?</li>
+        <li>What helps communities manage resources together?</li>
+      </ul>
+      <p>I work with field experiments, surveys and observational causal inference. I hold an MA in Economics from the University of Zurich.</p>
+      <p>Other than that, I love playing and recording music!</p>
+    </div>
+    <div class="side">
+      <img class="portrait" src="portrait.jpg" alt="Portrait of Remo Agovic">
+    </div>
+  </section>
 
-/* Papers: bold title, grey description underneath */
-#work-in-progress ul {
-  list-style: none;
-  padding-left: 0;
-  margin-bottom: 0;
-}
-#work-in-progress li {
-  margin-bottom: 20px;
-}
-#work-in-progress li > em {
-  font-style: normal;
-  font-weight: 700;
-}
-.note {
-  display: block;
-  margin-top: 3px;
-  font-size: 15px;
-  line-height: 1.55;
-  color: #5f6b76;
-}
+  <section class="row grid">
+    <h2>Work in Progress</h2>
 
-/* Small screens: portrait under the text */
-@media (max-width: 768px) {
-  .profile-container {
-    flex-direction: column;
-    gap: 0;
-  }
-  .profile-text {
-    order: 1;
-  }
-  .profile-image {
-    order: 2;
-    flex: none;
-    width: 160px;
-    margin-top: 8px;
-  }
-}
-</style>
+    <article class="paper">
+      <div class="text">
+        <span class="num">1</span>
+        <h3>Granted Centrally, Implemented Locally: When Collective Land Rights Extend the State</h3>
+        <p>In 687 municipalities of the Brazilian Amazon, recognizing collective land rights raises birth registration and cash-transfer enrollment, more so where mayors have political incentives to act.</p>
+      </div>
+      <div class="with"></div>
+    </article>
 
-<div class="site-header">
-<div>
-<h1 class="site-name">Remo Agovic</h1>
-<p class="site-role">PhD candidate in political science, University of Bern and Wyss Academy for Nature</p>
-</div>
-<div class="site-nav">
-<a href="RemoAgovic_CV.pdf">CV</a><a href="mailto:remo.agovic@wyssacademy.org">Email</a><a href="https://www.linkedin.com/in/remo-agovic-34487b167/">LinkedIn</a><a href="https://github.com/RemoAgovic">GitHub</a>
-</div>
-</div>
+    <article class="paper">
+      <div class="text">
+        <span class="num">2</span>
+        <h3>Better Together? Management and Monitoring Preferences for Community-Based Conservation in Madagascar</h3>
+        <p>In a conjoint experiment, 529 residents of north-eastern Madagascar prefer conservation run jointly by state and community over either alone, even those who distrust the government.</p>
+      </div>
+      <div class="with">With <a href="https://www.wyssacademy.org/en/about-us/team/dr-stefano-jud">Stefano Jud</a>, <a href="https://www.wyssacademy.org/en/about-us/team/prof-dr-quynh-nguyen">Quynh Nguyen</a> and <a href="https://www.wyssacademy.org/en/about-us/team/henrique-sposito">Henrique Sposito</a></div>
+    </article>
 
-<div class="profile-container">
-<div class="profile-text">
+    <article class="paper">
+      <div class="text">
+        <span class="num">3</span>
+        <h3>Community-Based Fire Monitoring and Gender Inclusion in Viet Nam</h3>
+        <p>A randomized controlled trial of a fire monitoring intervention we designed, with survey experiments on collective action and the inclusion of women.</p>
+      </div>
+      <div class="with">With <a href="https://www.wyssacademy.org/en/about-us/team/dr-stefano-jud">Stefano Jud</a>, <a href="https://www.wyssacademy.org/en/about-us/team/prof-dr-quynh-nguyen">Quynh Nguyen</a> and <a href="https://www.wyssacademy.org/en/about-us/team/henrique-sposito">Henrique Sposito</a></div>
+    </article>
 
-## Background
+    <article class="paper">
+      <div class="text">
+        <span class="num">4</span>
+        <h3>Armed Conflict and Land-Use Dynamics: A Global Comparative Analysis</h3>
+        <p>A global difference-in-differences on 23 years of satellite land-cover maps and 150,000 conflict events in 50 countries. Built-up land expands near conflict; cropland and forests move in opposite directions across countries.</p>
+      </div>
+      <div class="with">With <a href="https://www.wyssacademy.org/en/about-us/team/henrique-sposito">Henrique Sposito</a>, <a href="https://www.wyssacademy.org/en/about-us/team/dr-stefano-jud">Stefano Jud</a> and <a href="https://www.wyssacademy.org/en/about-us/team/prof-dr-quynh-nguyen">Quynh Nguyen</a></div>
+    </article>
 
-I am a **PhD candidate in political science** (University of Bern) with an **MA in Economics** (University of Zurich), studying community-based governance. I work at the [Institute of Political Science](https://www.ipw.unibe.ch/) and the [Wyss Academy for Nature](https://www.wyssacademy.org/en).
+    <article class="paper">
+      <div class="text">
+        <span class="num">5</span>
+        <h3>Narrative Divide: Divergent Perspectives and Media Stereotyping of Immigrants</h3>
+      </div>
+      <div class="with">With <a href="https://jopieadema.github.io/">Joop Adema</a>, <a href="https://kai-gehring.net/">Kai Gehring</a> and <a href="https://www.ifo.de/en/poutvaara-p">Panu Poutvaara</a></div>
+    </article>
+  </section>
 
-**My research is on the political economy of community-based governance:** what happens when governments hand authority over land and natural resources to local communities. I ask when this brings the state closer to people, how residents want to share authority with the government, and what helps communities manage resources together.
-
-- **Current work:** collective land rights and access to public services in the Brazilian Amazon; preferences for community-based conservation in Madagascar; community fire monitoring and the inclusion of women in Viet Nam; and armed conflict and land use worldwide
-- **Methods:** causal inference with administrative, geospatial and text data; randomized controlled trials; survey and conjoint experiments
-
-Other than that, I love playing and recording music!
+  <section class="row grid">
+    <h2>Contact</h2>
+    <div class="main">
+      <p class="lead">Happy to talk!</p>
+      <p><a href="mailto:remo.agovic@wyssacademy.org">remo.agovic@wyssacademy.org</a></p>
+    </div>
+    <div class="side">
+      <a href="https://www.wyssacademy.org/en/about-us/team/remo-agovic">Wyss Academy profile</a>
+    </div>
+  </section>
 
 </div>
-<div class="profile-image">
-<img src="portrait.jpg" style="border-radius: 8px;">
-</div>
-</div>
-
----
-
-## Work in Progress
-
-- *Granted Centrally, Implemented Locally: When Collective Land Rights Extend the State.*
-  <span class="note">Across 687 municipalities of the Brazilian Amazon, recognizing collective land rights raises birth registration and enrollment in cash transfers and public services, and more so under left-leaning mayors and mayors who can stand for reelection.</span>
-- *Better Together? Management and Monitoring Preferences for Community-Based Conservation in Madagascar.*
-  <span class="note">With [Stefano Jud](https://www.wyssacademy.org/en/about-us/team/dr-stefano-jud), [Quynh Nguyen](https://www.wyssacademy.org/en/about-us/team/prof-dr-quynh-nguyen) and [Henrique Sposito](https://www.wyssacademy.org/en/about-us/team/henrique-sposito). In a conjoint experiment with 529 residents of north-eastern Madagascar, respondents prefer conservation programs managed and monitored jointly by the state and the community over either alone, even those who trust the government least.</span>
-- *Community-Based Fire Monitoring and Gender Inclusion in Viet Nam.*
-  <span class="note">With [Stefano Jud](https://www.wyssacademy.org/en/about-us/team/dr-stefano-jud), [Quynh Nguyen](https://www.wyssacademy.org/en/about-us/team/prof-dr-quynh-nguyen) and [Henrique Sposito](https://www.wyssacademy.org/en/about-us/team/henrique-sposito). We designed a community-based fire monitoring intervention in Viet Nam and test it in a randomized controlled trial, combined with survey experiments. Two papers in preparation, on barriers to collective action and on the inclusion of women in community-based fire management.</span>
-- *Armed Conflict and Land-Use Dynamics: A Global Comparative Analysis.*
-  <span class="note">With [Henrique Sposito](https://www.wyssacademy.org/en/about-us/team/henrique-sposito), [Stefano Jud](https://www.wyssacademy.org/en/about-us/team/dr-stefano-jud) and [Quynh Nguyen](https://www.wyssacademy.org/en/about-us/team/prof-dr-quynh-nguyen). We run a global staggered difference-in-differences on 23 years of 30-meter satellite land-cover maps and over 150,000 georeferenced conflict events, spanning 88 armed conflicts in 50 countries, and pool the country estimates in a meta-analysis. We find a small but growing expansion of built-up land near conflict events, while cropland and forests move in opposite directions from one country to the next.</span>
-- *Narrative Divide: Divergent Perspectives and Media Stereotyping of Immigrants.*
-  <span class="note">With [Joop Adema](https://jopieadema.github.io/), [Kai Gehring](https://kai-gehring.net/) and [Panu Poutvaara](https://www.ifo.de/en/poutvaara-p).</span>
-
----
-
-## Contact
-
-Happy to talk!
-
-remo.agovic@wyssacademy.org
-[CV (PDF)](RemoAgovic_CV.pdf) · [Wyss Academy profile](https://www.wyssacademy.org/en/about-us/team/remo-agovic) · [LinkedIn](https://www.linkedin.com/in/remo-agovic-34487b167/) · [GitHub](https://github.com/RemoAgovic)
 
 <!-- Visitor counter (GoatCounter): no cookies, loads in the background. "remoagovic" is the GoatCounter account name. -->
 <script data-goatcounter="https://remoagovic.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+```

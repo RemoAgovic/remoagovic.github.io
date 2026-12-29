@@ -1,12 +1,21 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en" xml:lang="en">
 
 <head>
 
 <meta charset="utf-8" />
 <meta name="generator" content="pandoc" />
 <meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>Remo Agovic – PhD Candidate in Political Science, University of
+Bern</title>
+
+<script src="site_libs/header-attrs-2.30/header-attrs.js"></script>
 <meta name="description" content="PhD candidate in political science (University of Bern) with an MA in Economics (University of Zurich), studying community-based governance." />
 <meta name="author" content="Remo Agovic" />
 <meta name="keywords" content="Remo Agovic, political science, PhD candidate, University of Bern, Wyss Academy for Nature, community-based governance, community-based conservation, collective land rights, political economy" />
@@ -22,31 +31,228 @@
 <meta name="twitter:description" content="PhD candidate in political science (University of Bern) with an MA in Economics (University of Zurich), studying community-based governance." />
 <meta name="twitter:image" content="https://remoagovic.github.io/portrait.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Remo Agovic","url":"https://remoagovic.github.io/"},{"@type":"Person","name":"Remo Agovic","url":"https://remoagovic.github.io/","image":"https://remoagovic.github.io/portrait.jpg","jobTitle":"PhD candidate in political science","affiliation":[{"@type":"CollegeOrUniversity","name":"University of Bern"},{"@type":"Organization","name":"Wyss Academy for Nature"}],"alumniOf":[{"@type":"CollegeOrUniversity","name":"University of Zurich"},{"@type":"CollegeOrUniversity","name":"University of Bern"}],"knowsAbout":["community-based governance","political economy","community-based conservation","collective land rights"],"sameAs":["https://www.wyssacademy.org/en/about-us/team/remo-agovic","https://www.linkedin.com/in/remo-agovic-34487b167/","https://github.com/RemoAgovic"]}]}</script>
+<style>
+/*
+  Mock in the spirit of Swiss typography of the 1960s and 70s.
+  One typeface (Helvetica), two weights, four sizes, a 12-column grid,
+  black rules, square corners, text set flush left.
+*/
+:root {
+  --ink: #111111;
+  --paper: #ffffff;
+  --red: #d7261c;
+  --gap: 24px;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.42;
+  -webkit-font-smoothing: antialiased;
+}
+p {
+  margin: 0 0 14px 0;
+}
+a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+a:hover, a:focus {
+  color: var(--red);
+}
+strong {
+  font-weight: 700;
+}
 
+/* The page and its 12-column grid */
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 40px 40px 96px 40px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gap);
+}
 
+/* Masthead: name, role, links */
+.masthead {
+  border-top: 6px solid var(--ink);
+  padding: 18px 0 56px 0;
+}
+.masthead .name {
+  grid-column: 1 / span 9;
+}
+.masthead h1 {
+  margin: 0 0 14px -3px;
+  font-size: 76px;
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+}
+.masthead .role {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+.masthead nav {
+  grid-column: 10 / span 3;
+  padding-top: 8px;
+}
+.masthead nav a {
+  display: block;
+  margin-bottom: 4px;
+}
 
+/* A section: label in the left columns, content to the right */
+.row {
+  border-top: 2px solid var(--ink);
+  padding: 14px 0 64px 0;
+}
+.row h2 {
+  grid-column: 1 / span 3;
+  margin: 0 0 20px 0;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.42;
+}
+.row .main {
+  grid-column: 4 / span 6;
+}
+.row .side {
+  grid-column: 10 / span 3;
+}
 
-<title>Remo Agovic – PhD Candidate in Political Science, University of Bern</title>
+/* Background */
+.lead {
+  margin-bottom: 20px;
+  font-size: 22px;
+  line-height: 1.28;
+  letter-spacing: -0.01em;
+}
+.lines {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.lines li {
+  margin-bottom: 6px;
+}
+.asks {
+  margin: 0 0 6px 0;
+}
+.questions {
+  margin: 0 0 24px 0;
+}
+.questions li {
+  position: relative;
+  margin-bottom: 3px;
+  padding-left: 24px;
+}
+.questions li::before {
+  content: "\2013";
+  position: absolute;
+  left: 0;
+}
+.portrait {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+  filter: grayscale(1) contrast(1.06);
+}
 
-<script src="site_libs/header-attrs-2.30/header-attrs.js"></script>
-<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<link href="site_libs/bootstrap-3.3.5/css/flatly.min.css" rel="stylesheet" />
-<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
-<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
-<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
-<style>h1 {font-size: 34px;}
-       h1.title {font-size: 38px;}
-       h2 {font-size: 30px;}
-       h3 {font-size: 24px;}
-       h4 {font-size: 18px;}
-       h5 {font-size: 16px;}
-       h6 {font-size: 12px;}
-       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
-       pre:not([class]) { background-color: white }</style>
-<script src="site_libs/navigation-1.1/tabsets.js"></script>
-<link href="site_libs/highlightjs-9.12.0/default.css" rel="stylesheet" />
-<script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
+/* Papers: number, title and finding, co-authors */
+.paper {
+  grid-column: 4 / span 9;
+  display: grid;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  column-gap: var(--gap);
+  margin-bottom: 30px;
+}
+.paper:last-child {
+  margin-bottom: 0;
+}
+.paper .text {
+  grid-column: 1 / span 6;
+  position: relative;
+  padding-left: 34px;
+}
+.paper .num {
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-weight: 700;
+  color: var(--red);
+}
+.paper h3 {
+  margin: 0 0 4px 0;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.paper p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.42;
+}
+.paper .with {
+  grid-column: 7 / span 3;
+  font-size: 15px;
+  line-height: 1.42;
+}
+
+/* Small screens: one column */
+@media (max-width: 820px) {
+  .page {
+    padding: 24px 20px 64px 20px;
+  }
+  .grid, .paper {
+    display: block;
+  }
+  .masthead {
+    padding-bottom: 36px;
+  }
+  .masthead h1 {
+    font-size: 52px;
+  }
+  .masthead .role {
+    font-size: 19px;
+  }
+  .masthead nav {
+    padding-top: 20px;
+  }
+  .masthead nav a {
+    display: inline-block;
+    margin-right: 18px;
+  }
+  .row {
+    padding-bottom: 44px;
+  }
+  .lead {
+    font-size: 20px;
+  }
+  .portrait {
+    width: 60%;
+    margin-top: 24px;
+  }
+  .paper .with {
+    padding-left: 34px;
+    margin-top: 4px;
+  }
+}
+</style>
 
 <style type="text/css">
   code{white-space: pre-wrap;}
@@ -55,18 +261,8 @@
   div.column{display: inline-block; vertical-align: top; width: 50%;}
   div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
   ul.task-list{list-style: none;}
-    </style>
-
-<style type="text/css">code{white-space: pre;}</style>
-<script type="text/javascript">
-if (window.hljs) {
-  hljs.configure({languages: []});
-  hljs.initHighlightingOnLoad();
-  if (document.readyState && document.readyState === "complete") {
-    window.setTimeout(function() { hljs.initHighlighting(); }, 0);
-  }
-}
-</script>
+      .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
 
 
 
@@ -74,89 +270,6 @@ if (window.hljs) {
 
 
 
-
-
-<style type = "text/css">
-.main-container {
-  max-width: 940px;
-  margin-left: auto;
-  margin-right: auto;
-}
-img {
-  max-width:100%;
-}
-.tabbed-pane {
-  padding-top: 12px;
-}
-.html-widget {
-  margin-bottom: 20px;
-}
-button.code-folding-btn:focus {
-  outline: none;
-}
-summary {
-  display: list-item;
-}
-details > summary > p:only-child {
-  display: inline;
-}
-pre code {
-  padding: 0;
-}
-</style>
-
-
-
-<!-- tabsets -->
-
-<style type="text/css">
-.tabset-dropdown > .nav-tabs {
-  display: inline-table;
-  max-height: 500px;
-  min-height: 44px;
-  overflow-y: auto;
-  border: 1px solid #ddd;
-  border-radius: 4px;
-}
-
-.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
-  content: "\e259";
-  font-family: 'Glyphicons Halflings';
-  display: inline-block;
-  padding: 10px;
-  border-right: 1px solid #ddd;
-}
-
-.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
-  content: "\e258";
-  font-family: 'Glyphicons Halflings';
-  border: none;
-}
-
-.tabset-dropdown > .nav-tabs > li.active {
-  display: block;
-}
-
-.tabset-dropdown > .nav-tabs > li > a,
-.tabset-dropdown > .nav-tabs > li > a:focus,
-.tabset-dropdown > .nav-tabs > li > a:hover {
-  border: none;
-  display: inline-block;
-  border-radius: 4px;
-  background-color: transparent;
-}
-
-.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
-  display: block;
-  float: none;
-}
-
-.tabset-dropdown > .nav-tabs > li {
-  display: none;
-}
-</style>
-
-<!-- code folding -->
 
 
 
@@ -166,307 +279,118 @@ pre code {
 <body>
 
 
-<div class="container-fluid main-container">
 
 
 
 
-<div id="header">
 
+<!--
+  The page is written as plain HTML so the layout stays exact.
+  To change text, edit it between the tags below and knit.
+  Styles and search-engine tags live in _head.html.
+-->
+<div class="page">
 
+  <header class="masthead grid">
+    <div class="name">
+      <h1>Remo Agovic</h1>
+      <p class="role">PhD candidate in political science<br>University of Bern and Wyss Academy for Nature</p>
+    </div>
+    <nav>
+      <a href="RemoAgovic_CV.pdf">CV</a>
+      <a href="mailto:remo.agovic@wyssacademy.org">Email</a>
+      <a href="https://www.linkedin.com/in/remo-agovic-34487b167/">LinkedIn</a>
+      <a href="https://github.com/RemoAgovic">GitHub</a>
+    </nav>
+  </header>
 
-<h1 class="title toc-ignore">Remo Agovic</h1>
+  <section class="row grid">
+    <h2>Background</h2>
+    <div class="main">
+      <p class="lead">I study community-based governance: what happens when governments hand authority over land and natural resources to local communities.</p>
+      <p class="asks">My dissertation (currently) asks:</p>
+      <ul class="lines questions">
+        <li>When does it bring the state closer to people?</li>
+        <li>How do residents want to share authority with the government?</li>
+        <li>What helps communities manage resources together?</li>
+      </ul>
+      <p>I work with field experiments, surveys and observational causal inference. I hold an MA in Economics from the University of Zurich.</p>
+      <p>Other than that, I love playing and recording music!</p>
+    </div>
+    <div class="side">
+      <img class="portrait" src="portrait.jpg" alt="Portrait of Remo Agovic">
+    </div>
+  </section>
+
+  <section class="row grid">
+    <h2>Work in Progress</h2>
+
+    <article class="paper">
+      <div class="text">
+        <span class="num">1</span>
+        <h3>Granted Centrally, Implemented Locally: When Collective Land Rights Extend the State</h3>
+        <p>In 687 municipalities of the Brazilian Amazon, recognizing collective land rights raises birth registration and cash-transfer enrollment, more so where mayors have political incentives to act.</p>
+      </div>
+      <div class="with"></div>
+    </article>
+
+    <article class="paper">
+      <div class="text">
+        <span class="num">2</span>
+        <h3>Better Together? Management and Monitoring Preferences for Community-Based Conservation in Madagascar</h3>
+        <p>In a conjoint experiment, 529 residents of north-eastern Madagascar prefer conservation run jointly by state and community over either alone, even those who distrust the government.</p>
+      </div>
+      <div class="with">With <a href="https://www.wyssacademy.org/en/about-us/team/dr-stefano-jud">Stefano Jud</a>, <a href="https://www.wyssacademy.org/en/about-us/team/prof-dr-quynh-nguyen">Quynh Nguyen</a> and <a href="https://www.wyssacademy.org/en/about-us/team/henrique-sposito">Henrique Sposito</a></div>
+    </article>
+
+    <article class="paper">
+      <div class="text">
+        <span class="num">3</span>
+        <h3>Community-Based Fire Monitoring and Gender Inclusion in Viet Nam</h3>
+        <p>A randomized controlled trial of a fire monitoring intervention we designed, with survey experiments on collective action and the inclusion of women.</p>
+      </div>
+      <div class="with">With <a href="https://www.wyssacademy.org/en/about-us/team/dr-stefano-jud">Stefano Jud</a>, <a href="https://www.wyssacademy.org/en/about-us/team/prof-dr-quynh-nguyen">Quynh Nguyen</a> and <a href="https://www.wyssacademy.org/en/about-us/team/henrique-sposito">Henrique Sposito</a></div>
+    </article>
+
+    <article class="paper">
+      <div class="text">
+        <span class="num">4</span>
+        <h3>Armed Conflict and Land-Use Dynamics: A Global Comparative Analysis</h3>
+        <p>A global difference-in-differences on 23 years of satellite land-cover maps and 150,000 conflict events in 50 countries. Built-up land expands near conflict; cropland and forests move in opposite directions across countries.</p>
+      </div>
+      <div class="with">With <a href="https://www.wyssacademy.org/en/about-us/team/henrique-sposito">Henrique Sposito</a>, <a href="https://www.wyssacademy.org/en/about-us/team/dr-stefano-jud">Stefano Jud</a> and <a href="https://www.wyssacademy.org/en/about-us/team/prof-dr-quynh-nguyen">Quynh Nguyen</a></div>
+    </article>
+
+    <article class="paper">
+      <div class="text">
+        <span class="num">5</span>
+        <h3>Narrative Divide: Divergent Perspectives and Media Stereotyping of Immigrants</h3>
+      </div>
+      <div class="with">With <a href="https://jopieadema.github.io/">Joop Adema</a>, <a href="https://kai-gehring.net/">Kai Gehring</a> and <a href="https://www.ifo.de/en/poutvaara-p">Panu Poutvaara</a></div>
+    </article>
+  </section>
+
+  <section class="row grid">
+    <h2>Contact</h2>
+    <div class="main">
+      <p class="lead">Happy to talk!</p>
+      <p><a href="mailto:remo.agovic@wyssacademy.org">remo.agovic@wyssacademy.org</a></p>
+    </div>
+    <div class="side">
+      <a href="https://www.wyssacademy.org/en/about-us/team/remo-agovic">Wyss Academy profile</a>
+    </div>
+  </section>
 
 </div>
 
-
-<style>
-/* Base: one text size, comfortable line height */
-body {
-  font-size: 17px;
-  line-height: 1.6;
-}
-.main-container {
-  max-width: 900px;
-}
-p {
-  margin-bottom: 14px;
-}
-a {
-  color: #1b6b47;
-}
-a:hover, a:focus {
-  color: #124a31;
-}
-hr {
-  margin: 40px 0 0 0;
-  border-top: 1px solid #e3e6e8;
-}
-
-/* Header: name, role line, links */
-#header {
-  display: none;
-}
-.site-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: 8px 28px;
-  margin-top: 36px;
-  padding-bottom: 18px;
-  border-bottom: 1px solid #e3e6e8;
-}
-.site-header p {
-  margin: 0;
-}
-.site-header .site-name {
-  font-size: 30px;
-  font-weight: 700;
-  line-height: 1.2;
-  margin: 0 0 4px 0;
-}
-.site-header .site-role {
-  font-size: 16px;
-  color: #5f6b76;
-}
-.site-nav {
-  font-size: 16px;
-}
-.site-nav a {
-  margin-left: 24px;
-  font-weight: 700;
-}
-.site-nav a:first-child {
-  margin-left: 0;
-}
-
-/* Section headings: all the same size */
-h2 {
-  font-size: 22px;
-  font-weight: 700;
-  line-height: 1.3;
-  margin: 36px 0 14px 0;
-}
-
-/* Profile: text left, portrait right */
-.profile-container {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 48px;
-}
-.profile-text {
-  flex: 1;
-}
-.profile-text ul {
-  padding-left: 22px;
-}
-.profile-text li {
-  margin-bottom: 8px;
-}
-.profile-image {
-  flex: 0 0 220px;
-  margin-top: 42px;
-}
-.profile-image img {
-  display: block;
-  width: 100%;
-}
-
-/* Papers: bold title, grey description underneath */
-#work-in-progress ul {
-  list-style: none;
-  padding-left: 0;
-  margin-bottom: 0;
-}
-#work-in-progress li {
-  margin-bottom: 20px;
-}
-#work-in-progress li > em {
-  font-style: normal;
-  font-weight: 700;
-}
-.note {
-  display: block;
-  margin-top: 3px;
-  font-size: 15px;
-  line-height: 1.55;
-  color: #5f6b76;
-}
-
-/* Small screens: portrait under the text */
-@media (max-width: 768px) {
-  .profile-container {
-    flex-direction: column;
-    gap: 0;
-  }
-  .profile-text {
-    order: 1;
-  }
-  .profile-image {
-    order: 2;
-    flex: none;
-    width: 160px;
-    margin-top: 8px;
-  }
-}
-</style>
-<div class="site-header">
-<div>
-<h1 class="site-name">Remo Agovic</h1>
-<p class="site-role">PhD candidate in political science, University of Bern and Wyss Academy for Nature</p>
-</div>
-<div class="site-nav">
-<a href="RemoAgovic_CV.pdf">CV</a><a href="mailto:remo.agovic@wyssacademy.org">Email</a><a href="https://www.linkedin.com/in/remo-agovic-34487b167/">LinkedIn</a><a href="https://github.com/RemoAgovic">GitHub</a>
-</div>
-</div>
-<div class="profile-container">
-<div id="background" class="section level2 profile-text">
-<h2>Background</h2>
-<p>I am a <strong>PhD candidate in political science</strong>
-(University of Bern) with an <strong>MA in Economics</strong>
-(University of Zurich), studying community-based governance. I work at
-the <a href="https://www.ipw.unibe.ch/">Institute of Political
-Science</a> and the <a href="https://www.wyssacademy.org/en">Wyss
-Academy for Nature</a>.</p>
-<p><strong>My research is on the political economy of community-based
-governance:</strong> what happens when governments hand authority over
-land and natural resources to local communities. I ask when this brings
-the state closer to people, how residents want to share authority with
-the government, and what helps communities manage resources
-together.</p>
-<ul>
-<li><strong>Current work:</strong> collective land rights and access to
-public services in the Brazilian Amazon; preferences for community-based
-conservation in Madagascar; community fire monitoring and the inclusion
-of women in Viet Nam; and armed conflict and land use worldwide<br />
-</li>
-<li><strong>Methods:</strong> causal inference with administrative,
-geospatial and text data; randomized controlled trials; survey and
-conjoint experiments</li>
-</ul>
-<p>Other than that, I love playing and recording music!</p>
-</div>
-<div class="profile-image">
-<p><img src="portrait.jpg" style="border-radius: 8px;"></p>
-</div>
-</div>
-<hr />
-<div id="work-in-progress" class="section level2">
-<h2>Work in Progress</h2>
-<ul>
-<li><em>Granted Centrally, Implemented Locally: When Collective Land
-Rights Extend the State.</em> <span class="note">Across 687
-municipalities of the Brazilian Amazon, recognizing collective land
-rights raises birth registration and enrollment in cash transfers and
-public services, and more so under left-leaning mayors and mayors who
-can stand for reelection.</span></li>
-<li><em>Better Together? Management and Monitoring Preferences for
-Community-Based Conservation in Madagascar.</em> <span
-class="note">With <a
-href="https://www.wyssacademy.org/en/about-us/team/dr-stefano-jud">Stefano
-Jud</a>, <a
-href="https://www.wyssacademy.org/en/about-us/team/prof-dr-quynh-nguyen">Quynh
-Nguyen</a> and <a
-href="https://www.wyssacademy.org/en/about-us/team/henrique-sposito">Henrique
-Sposito</a>. In a conjoint experiment with 529 residents of
-north-eastern Madagascar, respondents prefer conservation programs
-managed and monitored jointly by the state and the community over either
-alone, even those who trust the government least.</span></li>
-<li><em>Community-Based Fire Monitoring and Gender Inclusion in Viet
-Nam.</em> <span class="note">With <a
-href="https://www.wyssacademy.org/en/about-us/team/dr-stefano-jud">Stefano
-Jud</a>, <a
-href="https://www.wyssacademy.org/en/about-us/team/prof-dr-quynh-nguyen">Quynh
-Nguyen</a> and <a
-href="https://www.wyssacademy.org/en/about-us/team/henrique-sposito">Henrique
-Sposito</a>. We designed a community-based fire monitoring intervention
-in Viet Nam and test it in a randomized controlled trial, combined with
-survey experiments. Two papers in preparation, on barriers to collective
-action and on the inclusion of women in community-based fire
-management.</span></li>
-<li><em>Armed Conflict and Land-Use Dynamics: A Global Comparative
-Analysis.</em> <span class="note">With <a
-href="https://www.wyssacademy.org/en/about-us/team/henrique-sposito">Henrique
-Sposito</a>, <a
-href="https://www.wyssacademy.org/en/about-us/team/dr-stefano-jud">Stefano
-Jud</a> and <a
-href="https://www.wyssacademy.org/en/about-us/team/prof-dr-quynh-nguyen">Quynh
-Nguyen</a>. We run a global staggered difference-in-differences on 23
-years of 30-meter satellite land-cover maps and over 150,000
-georeferenced conflict events, spanning 88 armed conflicts in 50
-countries, and pool the country estimates in a meta-analysis. We find a
-small but growing expansion of built-up land near conflict events, while
-cropland and forests move in opposite directions from one country to the
-next.</span></li>
-<li><em>Narrative Divide: Divergent Perspectives and Media Stereotyping
-of Immigrants.</em> <span class="note">With <a
-href="https://jopieadema.github.io/">Joop Adema</a>, <a
-href="https://kai-gehring.net/">Kai Gehring</a> and <a
-href="https://www.ifo.de/en/poutvaara-p">Panu
-Poutvaara</a>.</span></li>
-</ul>
-<hr />
-</div>
-<div id="contact" class="section level2">
-<h2>Contact</h2>
-<p>Happy to talk!</p>
-<p><a href="mailto:remo.agovic@wyssacademy.org"
-class="email">remo.agovic@wyssacademy.org</a><br />
-<a href="RemoAgovic_CV.pdf">CV (PDF)</a> · <a
-href="https://www.wyssacademy.org/en/about-us/team/remo-agovic">Wyss
-Academy profile</a> · <a
-href="https://www.linkedin.com/in/remo-agovic-34487b167/">LinkedIn</a> ·
-<a href="https://github.com/RemoAgovic">GitHub</a></p>
 <!-- Visitor counter (GoatCounter): no cookies, loads in the background. "remoagovic" is the GoatCounter account name. -->
 <script data-goatcounter="https://remoagovic.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-</div>
 
 
-
-
-</div>
-
-<script>
-
-// add bootstrap table styles to pandoc tables
-function bootstrapStylePandocTables() {
-  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
-}
-$(document).ready(function () {
-  bootstrapStylePandocTables();
-});
-
-
-</script>
-
-<!-- tabsets -->
-
-<script>
-$(document).ready(function () {
-  window.buildTabsets("TOC");
-});
-
-$(document).ready(function () {
-  $('.tabset-dropdown > .nav-tabs > li').click(function () {
-    $(this).parent().toggleClass('nav-tabs-open');
-  });
-});
-</script>
 
 <!-- code folding -->
 
 
-<!-- dynamically load mathjax for compatibility with self-contained -->
-<script>
-  (function () {
-    var script = document.createElement("script");
-    script.type = "text/javascript";
-    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
-    document.getElementsByTagName("head")[0].appendChild(script);
-  })();
-</script>
 
 </body>
 </html>
