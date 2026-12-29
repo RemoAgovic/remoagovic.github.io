@@ -56,6 +56,12 @@ ul li {
   font-size: 0.85em;
   color: #6c757d;
 }
+a {
+  color: #1b6b47;
+}
+a:hover, a:focus {
+  color: #124a31;
+}
 </style>
 
 <div class="profile-container">
@@ -63,7 +69,7 @@ ul li {
 
 ### Background
 
-I am a **PhD candidate** at the Institute of Political Science and the Wyss Academy for Nature at the University of Bern. I hold a BSc in Economics from the University of Bern and an MSc in Economics from the University of Zurich.
+I am a **PhD candidate** at the [Institute of Political Science](https://www.ipw.unibe.ch/) and the [Wyss Academy for Nature](https://www.wyssacademy.org/en) at the University of Bern. I hold a BSc in Economics from the University of Bern and an MA in Economics from the University of Zurich.
 
 **My research is on the political economy of community-based governance:** what happens when governments hand authority over land and natural resources to local communities. I ask when this brings the state closer to people, how residents want to share authority with the government, and what helps communities manage resources together.
 
@@ -82,16 +88,16 @@ Other than that, I love playing and recording music!
 
 ## Work in Progress
 
-- **Agovic, R.**
-  *Granted Centrally, Implemented Locally: When Collective Land Rights Extend the State.*
-- *Community-Based Fire Monitoring and Gender Inclusion in Viet Nam.*
-  <span class="note">With Q. Nguyen, S. Jud, and H. Sposito (author order TBD). RCT experiment; two papers in preparation on barriers to collective action and on gender inclusion in community-based fire management. Intervention stats end of early June.</span>
+- *Granted Centrally, Implemented Locally: When Collective Land Rights Extend the State.*
+  <span class="note">Across 687 municipalities of the Brazilian Amazon, recognizing collective land rights raises birth registration and enrollment in cash transfers and public services, and more so under left-leaning mayors and mayors who can stand for reelection.</span>
 - *Better Together? Management and Monitoring Preferences for Community-Based Conservation in Madagascar.*
-  <span class="note">With Q. Nguyen, S. Jud, and H. Sposito (author order TBD). Conjoint experiment.</span>
-- **Sposito, H., Agovic, R., Jud, S., Nguyen, Q.**
-  *Armed Conflict and Land-Use Dynamics: A Global Comparative Analysis.*
-- **Adema, J., Agovic, R., Gehring, K., Poutvaara, P.**
-  *Narrative Divide: Divergent Perspectives and Media Stereotyping of Immigrants.*
+  <span class="note">With [Stefano Jud](https://www.wyssacademy.org/en/about-us/team/dr-stefano-jud), [Quynh Nguyen](https://www.wyssacademy.org/en/about-us/team/prof-dr-quynh-nguyen) and [Henrique Sposito](https://www.wyssacademy.org/en/about-us/team/henrique-sposito). In a conjoint experiment with 529 residents of north-eastern Madagascar, respondents prefer conservation programs managed and monitored jointly by the state and the community over either alone, even those who trust the government least.</span>
+- *Community-Based Fire Monitoring and Gender Inclusion in Viet Nam.*
+  <span class="note">With [Stefano Jud](https://www.wyssacademy.org/en/about-us/team/dr-stefano-jud), [Quynh Nguyen](https://www.wyssacademy.org/en/about-us/team/prof-dr-quynh-nguyen) and [Henrique Sposito](https://www.wyssacademy.org/en/about-us/team/henrique-sposito). We designed a community-based fire monitoring intervention in Viet Nam and test it in a randomized controlled trial, combined with survey experiments. Two papers in preparation, on barriers to collective action and on the inclusion of women in community-based fire management.</span>
+- *Armed Conflict and Land-Use Dynamics: A Global Comparative Analysis.*
+  <span class="note">With [Henrique Sposito](https://www.wyssacademy.org/en/about-us/team/henrique-sposito), [Stefano Jud](https://www.wyssacademy.org/en/about-us/team/dr-stefano-jud) and [Quynh Nguyen](https://www.wyssacademy.org/en/about-us/team/prof-dr-quynh-nguyen). We run a global staggered difference-in-differences on 23 years of 30-meter satellite land-cover maps and over 150,000 georeferenced conflict events, spanning 88 armed conflicts in 50 countries, and pool the country estimates in a meta-analysis. We find a small but growing expansion of built-up land near conflict events, while cropland and forests move in opposite directions from one country to the next.</span>
+- *Narrative Divide: Divergent Perspectives and Media Stereotyping of Immigrants.*
+  <span class="note">With [Joop Adema](https://jopieadema.github.io/), [Kai Gehring](https://kai-gehring.net/) and [Panu Poutvaara](https://www.ifo.de/en/poutvaara-p).</span>
 
 ---
 
@@ -100,7 +106,7 @@ Other than that, I love playing and recording music!
 Happy to talk!
 
 remo.agovic@wyssacademy.org
-GitHub: https://github.com/RemoAgovic
+[CV (PDF)](RemoAgovic_CV.pdf) · [Wyss Academy profile](https://www.wyssacademy.org/en/about-us/team/remo-agovic) · [LinkedIn](https://www.linkedin.com/in/remo-agovic-34487b167/) · [GitHub](https://github.com/RemoAgovic)
 
 <!-- Visitor counter (GoatCounter): no cookies, loads in the background. "remoagovic" is the GoatCounter account name. -->
 <script data-goatcounter="https://remoagovic.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
