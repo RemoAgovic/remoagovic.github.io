@@ -63,14 +63,14 @@ ul li {
 
 ### Background
 
-I am a **PhD candidate** at the Institute for Political Science and the Wyss Academy for Nature at the University of Bern. I hold a BSc in Economics from the University of Bern and an MSc in Economics from the University of Zurich.
+I am a **PhD candidate** at the Institute of Political Science and the Wyss Academy for Nature at the University of Bern. I hold a BSc in Economics from the University of Bern and an MSc in Economics from the University of Zurich.
 
-**My research focuses on political science and economics:**
+**My research is on the political economy of community-based governance:** what happens when governments hand authority over land and natural resources to local communities. I ask when this brings the state closer to people, how residents want to share authority with the government, and what helps communities manage resources together.
 
-- **Substantive areas:** the political economy of community-based conservation in South America; community-based fire management in Viet Nam; comparative research on conflict and land-use dynamics; and narrative economics surrounding immigration  
-- **Methods:** causal inference using econometric and geospatial approaches, randomized controlled trials, survey and text-based experiments  
+- **Current work:** collective land rights and access to public services in the Brazilian Amazon; preferences for community-based conservation in Madagascar; community fire monitoring and the inclusion of women in Viet Nam; and armed conflict and land use worldwide
+- **Methods:** causal inference with administrative, geospatial and text data; randomized controlled trials; survey and conjoint experiments
 
-Other than that, i love playing and recording music!
+Other than that, I love playing and recording music!
 
 </div>
 <div class="profile-image">
@@ -83,12 +83,11 @@ Other than that, i love playing and recording music!
 ## Work in Progress
 
 - **Agovic, R.**
-  *Collective Land Formalization and Electoral Politics: Political Incorporation in Local Brazilian Elections.*
-  <span class="note">Dissertation paper.</span>
+  *Granted Centrally, Implemented Locally: When Collective Land Rights Extend the State.*
 - *Community-Based Fire Monitoring and Gender Inclusion in Viet Nam.*
   <span class="note">With Q. Nguyen, S. Jud, and H. Sposito (author order TBD). RCT experiment; two papers in preparation on barriers to collective action and on gender inclusion in community-based fire management. Intervention stats end of early June.</span>
-- *Preferences for Community-Based Conservation.*
-  <span class="note">With Q. Nguyen, S. Jud, and H. Sposito (author order TBD). Conjoint experiment, to be fielded end of May.</span>
+- *Better Together? Management and Monitoring Preferences for Community-Based Conservation in Madagascar.*
+  <span class="note">With Q. Nguyen, S. Jud, and H. Sposito (author order TBD). Conjoint experiment.</span>
 - **Sposito, H., Agovic, R., Jud, S., Nguyen, Q.**
   *Armed Conflict and Land-Use Dynamics: A Global Comparative Analysis.*
 - **Adema, J., Agovic, R., Gehring, K., Poutvaara, P.**
@@ -100,5 +99,8 @@ Other than that, i love playing and recording music!
 
 Happy to talk!
 
-remo.agovic@wyssacademy.org  
+remo.agovic@wyssacademy.org
 GitHub: https://github.com/RemoAgovic
+
+<!-- Visitor counter (GoatCounter): no cookies, loads in the background. "remoagovic" is the GoatCounter account name. -->
+<script data-goatcounter="https://remoagovic.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
