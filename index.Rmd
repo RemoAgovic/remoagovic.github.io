@@ -112,7 +112,7 @@ a:hover, a:focus {
 
 ### Background
 
-I am a **PhD candidate in political science** (University of Bern) with an **MA in Economics** (University of Zurich), studying community-based governance. I work at the [Institute of Political Science](https://www.ipw.unibe.ch/) and the [Wyss Academy for Nature](https://www.wyssacademy.org/en), and hold a BSc in Economics from the University of Bern.
+I am a **PhD candidate in political science** (University of Bern) with an **MA in Economics** (University of Zurich), studying community-based governance. I work at the [Institute of Political Science](https://www.ipw.unibe.ch/) and the [Wyss Academy for Nature](https://www.wyssacademy.org/en).
 
 **My research is on the political economy of community-based governance:** what happens when governments hand authority over land and natural resources to local communities. I ask when this brings the state closer to people, how residents want to share authority with the government, and what helps communities manage resources together.
 
