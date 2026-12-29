@@ -1,20 +1,23 @@
 ---
 title: "Remo Agovic"
+pagetitle: "Remo Agovic – PhD Candidate in Political Science, University of Bern"
 output: html_document
 header-includes:
-  - <meta name="description" content="Remo Agovic — PhD candidate in political science and economics at the University of Bern and the Wyss Academy for Nature. Research on community-based conservation, fire management, conflict, and migration narratives.">
+  - <meta name="description" content="PhD candidate in political science (University of Bern) with an MA in Economics (University of Zurich), studying community-based governance.">
   - <meta name="author" content="Remo Agovic">
-  - <meta name="keywords" content="Remo Agovic, political science, community-based conservation, Wyss Academy, University of Bern, political science PhD, fire management Vietnam, narrative economics">
+  - <meta name="keywords" content="Remo Agovic, political science, PhD candidate, University of Bern, Wyss Academy for Nature, community-based governance, community-based conservation, collective land rights, political economy">
   - <link rel="canonical" href="https://remoagovic.github.io/">
   - <meta property="og:type" content="profile">
+  - <meta property="og:site_name" content="Remo Agovic">
   - <meta property="og:title" content="Remo Agovic">
-  - <meta property="og:description" content="PhD candidate in political science and economics at the University of Bern and the Wyss Academy for Nature.">
+  - <meta property="og:description" content="PhD candidate in political science (University of Bern) with an MA in Economics (University of Zurich), studying community-based governance.">
   - <meta property="og:url" content="https://remoagovic.github.io/">
   - <meta property="og:image" content="https://remoagovic.github.io/portrait.jpg">
   - <meta name="twitter:card" content="summary">
   - <meta name="twitter:title" content="Remo Agovic">
-  - <meta name="twitter:description" content="PhD candidate in political science and economics at the University of Bern and the Wyss Academy for Nature.">
+  - <meta name="twitter:description" content="PhD candidate in political science (University of Bern) with an MA in Economics (University of Zurich), studying community-based governance.">
   - <meta name="twitter:image" content="https://remoagovic.github.io/portrait.jpg">
+  - '<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Remo Agovic","url":"https://remoagovic.github.io/"},{"@type":"Person","name":"Remo Agovic","url":"https://remoagovic.github.io/","image":"https://remoagovic.github.io/portrait.jpg","jobTitle":"PhD candidate in political science","affiliation":[{"@type":"CollegeOrUniversity","name":"University of Bern"},{"@type":"Organization","name":"Wyss Academy for Nature"}],"alumniOf":[{"@type":"CollegeOrUniversity","name":"University of Zurich"},{"@type":"CollegeOrUniversity","name":"University of Bern"}],"knowsAbout":["community-based governance","political economy","community-based conservation","collective land rights"],"sameAs":["https://www.wyssacademy.org/en/about-us/team/remo-agovic","https://www.linkedin.com/in/remo-agovic-34487b167/","https://github.com/RemoAgovic"]}]}</script>'
 ---
 
 <style>
@@ -109,7 +112,7 @@ a:hover, a:focus {
 
 ### Background
 
-I am a **PhD candidate** at the [Institute of Political Science](https://www.ipw.unibe.ch/) and the [Wyss Academy for Nature](https://www.wyssacademy.org/en) at the University of Bern. I hold a BSc in Economics from the University of Bern and an MA in Economics from the University of Zurich.
+I am a **PhD candidate in political science** (University of Bern) with an **MA in Economics** (University of Zurich), studying community-based governance. I work at the [Institute of Political Science](https://www.ipw.unibe.ch/) and the [Wyss Academy for Nature](https://www.wyssacademy.org/en), and hold a BSc in Economics from the University of Bern.
 
 **My research is on the political economy of community-based governance:** what happens when governments hand authority over land and natural resources to local communities. I ask when this brings the state closer to people, how residents want to share authority with the government, and what helps communities manage resources together.
 
