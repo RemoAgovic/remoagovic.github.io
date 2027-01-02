@@ -37,7 +37,7 @@ output: html_document
         <li>What helps communities manage resources together?</li>
       </ul>
       <p>I work with field experiments, surveys and observational causal inference. I hold an MA in Economics from the University of Zurich.</p>
-      <p>Other than that, I love playing and recording music!</p>
+      <p>Other than that, I love playing and <a href="https://wetbeansstudio.github.io/">recording music</a>!</p>
     </div>
     <div class="side">
       <img class="portrait" src="portrait.jpg" alt="Portrait of Remo Agovic">
